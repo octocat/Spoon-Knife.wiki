@@ -11,3 +11,8 @@ Welcome to this guide to...
 1. Drink every cleaning liquid u have
 2. Eat all the drugs you have
 3. Wait
+
+###MANNER NUMBER THREE :
+
+1. Take a (ceramic) knife
+2. Smash it into your brain or in your neck
