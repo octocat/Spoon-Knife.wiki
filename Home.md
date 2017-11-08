@@ -1,25 +1,9 @@
-### Welcome to the Spoon-Knife wiki!cxcxcxcx
+Well hello there!
 
+This repository is meant to provide an example for forking a repository on GitHub.
 
-This repo is for octocat's ass only.
+Creating a fork is producing a personal copy of someone else's project. Forks act as a sort of bridge between the original repository and your personal copy. You can submit Pull Requests to help make other people's projects better by offering your changes up to the original project. Forking is at the core of social coding at GitHub.
 
-> This repo is ass.
+After forking this repository, you can make some changes to the project, and submit a Pull Request as practice.
 
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-![](https://octodex.github.com/images/deckfailcat.png)
-
+For some more information on how to fork a repository, check out our guide, "Forking Projects"". Thanks! 💖
