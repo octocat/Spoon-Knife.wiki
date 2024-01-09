@@ -1,2 +1,0 @@
-Adidasuz
-Adidasuz@umail.uz 
