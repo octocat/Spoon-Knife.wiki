@@ -1,1 +1,0 @@
-Salom adidasuz kapkir-cho'mich 
